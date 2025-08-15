@@ -10,12 +10,6 @@
     background-size: cover;
     text-align: center;
 
-    @media (max-width: 768px) {
-    background-image: url(../images/hero_celular.jpeg);
-    padding-top: calc(50vw + 50px);
-    background-size: contain;
-    margin-top: -55px;
-    }
 
     .button {
         margin-top: 2vw;
